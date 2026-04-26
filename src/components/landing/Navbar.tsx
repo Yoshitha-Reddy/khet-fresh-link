@@ -1,15 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { ThemeToggle } from "@/components/ThemeToggle";
-import { Sprout } from "lucide-react";
+import logo from "@/assets/khetlink-logo.jpg";
 
 export const Navbar = () => {
   return (
     <header className="sticky top-0 z-50 w-full backdrop-blur-xl bg-background/70 border-b border-border/50">
       <div className="container flex h-16 items-center justify-between">
         <a href="#" className="flex items-center gap-2 group">
-          <div className="h-9 w-9 rounded-xl bg-gradient-primary grid place-items-center shadow-soft group-hover:scale-105 transition-smooth">
-            <Sprout className="h-5 w-5 text-primary-foreground" strokeWidth={2.5} />
-          </div>
+          <img
+            src={logo}
+            alt="Khetlink logo"
+            className="h-9 w-9 rounded-xl object-cover shadow-soft group-hover:scale-105 transition-smooth"
+          />
           <span className="font-display text-xl font-bold tracking-tight">Khetlink</span>
         </a>
 
